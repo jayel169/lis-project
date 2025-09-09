@@ -1,0 +1,89 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    /* Cool gradient background */
+    background: linear-gradient(135deg, #c6f2ea 0%, #ACB6E5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 40px 32px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+form h2 {
+    margin-bottom: 12px;
+    color: #222;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+label {
+    color: #333;
+    font-weight: 500;
+}
+
+input[type="email"],
+input[type="password"] {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.7);
+    margin-bottom: 8px;
+    transition: border 0.2s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border: 1.5px solid #74ebd5;
+}
+
+button[type="submit"] {
+    padding: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #74ebd5 0%, #ACB6E5 100%);
+    color: #222;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: linear-gradient(90deg, #ACB6E5 0%, #74ebd5 100%);
+}
+
+#error-message {
+    color: #e74c3c;
+    text-align: center;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.help {
+    text-align: center;
+    margin-top: 18px;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.help a {
+    color: #222;
+    text-decoration: underline;
+}
